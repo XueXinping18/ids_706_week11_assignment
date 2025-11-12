@@ -113,8 +113,6 @@ To optimize the pipeline for maximum efficiency, I employed multiple complementa
 
 ![Optimized Query Execution Plan](screenshots/optimized.png)
 
-**[INSERT YOUR OPTIMIZED EXPLAIN PLAN SCREENSHOT HERE]**
-
 ---
 
 ### 3. Successful Pipeline Execution
